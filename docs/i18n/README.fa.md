@@ -10,7 +10,7 @@ CutNet وای‌فای و دادهٔ همراه را برای برنامه‌ه�
 
 <a href="https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-fa"><img src="https://img.shields.io/badge/Google_Play-CutNet-000000?style=for-the-badge&logo=googleplay&logoColor=white" alt="دریافت از Google Play" height="40"></a>
 
-[**📲 دریافت از Google Play**](https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-fa) · [وب‌سایت](https://nourddinak.github.io/CutNet/) · [نسخهٔ کامل به انگلیسی](../../README.md)
+[**📲 دریافت از Google Play**](https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-fa) · [وب‌سایت](https://cutnet.bridgeapi.top/) · [نسخهٔ کامل به انگلیسی](../../README.md)
 
 <img src="../assets/screens/start.webp" width="140" alt="CutNet"> <img src="../assets/screens/home.webp" width="140" alt="CutNet"> <img src="../assets/screens/online.webp" width="140" alt="CutNet">
 

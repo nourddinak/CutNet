@@ -10,7 +10,7 @@ CutNet chặn Wi-Fi và dữ liệu di động của những ứng dụng bạn 
 
 <a href="https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-vi"><img src="https://img.shields.io/badge/Google_Play-CutNet-000000?style=for-the-badge&logo=googleplay&logoColor=white" alt="Tải trên Google Play" height="40"></a>
 
-[**📲 Tải trên Google Play**](https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-vi) · [Trang web](https://nourddinak.github.io/CutNet/) · [Phiên bản đầy đủ bằng tiếng Anh](../../README.md)
+[**📲 Tải trên Google Play**](https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-vi) · [Trang web](https://cutnet.bridgeapi.top/) · [Phiên bản đầy đủ bằng tiếng Anh](../../README.md)
 
 <img src="../assets/screens/start.webp" width="140" alt="CutNet"> <img src="../assets/screens/home.webp" width="140" alt="CutNet"> <img src="../assets/screens/online.webp" width="140" alt="CutNet">
 

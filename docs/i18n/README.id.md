@@ -10,7 +10,7 @@ CutNet memblokir Wi-Fi dan data seluler untuk aplikasi yang kamu pilih, sementar
 
 <a href="https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-id"><img src="https://img.shields.io/badge/Google_Play-CutNet-000000?style=for-the-badge&logo=googleplay&logoColor=white" alt="Dapatkan di Google Play" height="40"></a>
 
-[**📲 Dapatkan di Google Play**](https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-id) · [Situs web](https://nourddinak.github.io/CutNet/) · [Versi lengkap dalam bahasa Inggris](../../README.md)
+[**📲 Dapatkan di Google Play**](https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-id) · [Situs web](https://cutnet.bridgeapi.top/) · [Versi lengkap dalam bahasa Inggris](../../README.md)
 
 <img src="../assets/screens/start.webp" width="140" alt="CutNet"> <img src="../assets/screens/home.webp" width="140" alt="CutNet"> <img src="../assets/screens/online.webp" width="140" alt="CutNet">
 

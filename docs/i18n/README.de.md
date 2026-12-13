@@ -10,7 +10,7 @@ CutNet sperrt WLAN und mobile Daten für die Apps, die du auswählst, während d
 
 <a href="https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-de"><img src="https://img.shields.io/badge/Google_Play-CutNet-000000?style=for-the-badge&logo=googleplay&logoColor=white" alt="Jetzt bei Google Play" height="40"></a>
 
-[**📲 Jetzt bei Google Play**](https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-de) · [Website](https://nourddinak.github.io/CutNet/) · [Vollständige Version auf Englisch](../../README.md)
+[**📲 Jetzt bei Google Play**](https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-de) · [Website](https://cutnet.bridgeapi.top/) · [Vollständige Version auf Englisch](../../README.md)
 
 <img src="../assets/screens/start.webp" width="140" alt="CutNet"> <img src="../assets/screens/home.webp" width="140" alt="CutNet"> <img src="../assets/screens/online.webp" width="140" alt="CutNet">
 

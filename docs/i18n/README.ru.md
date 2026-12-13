@@ -10,7 +10,7 @@ CutNet блокирует Wi-Fi и мобильный интернет для в
 
 <a href="https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-ru"><img src="https://img.shields.io/badge/Google_Play-CutNet-000000?style=for-the-badge&logo=googleplay&logoColor=white" alt="Скачать в Google Play" height="40"></a>
 
-[**📲 Скачать в Google Play**](https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-ru) · [Сайт](https://nourddinak.github.io/CutNet/) · [Полная версия на английском](../../README.md)
+[**📲 Скачать в Google Play**](https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-ru) · [Сайт](https://cutnet.bridgeapi.top/) · [Полная версия на английском](../../README.md)
 
 <img src="../assets/screens/start.webp" width="140" alt="CutNet"> <img src="../assets/screens/home.webp" width="140" alt="CutNet"> <img src="../assets/screens/online.webp" width="140" alt="CutNet">
 

@@ -10,7 +10,7 @@ CutNet آپ کی منتخب کردہ ایپس کے لیے وائی فائی او
 
 <a href="https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-ur"><img src="https://img.shields.io/badge/Google_Play-CutNet-000000?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play سے حاصل کریں" height="40"></a>
 
-[**📲 Google Play سے حاصل کریں**](https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-ur) · [ویب سائٹ](https://nourddinak.github.io/CutNet/) · [انگریزی میں مکمل ورژن](../../README.md)
+[**📲 Google Play سے حاصل کریں**](https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-ur) · [ویب سائٹ](https://cutnet.bridgeapi.top/) · [انگریزی میں مکمل ورژن](../../README.md)
 
 <img src="../assets/screens/start.webp" width="140" alt="CutNet"> <img src="../assets/screens/home.webp" width="140" alt="CutNet"> <img src="../assets/screens/online.webp" width="140" alt="CutNet">
 

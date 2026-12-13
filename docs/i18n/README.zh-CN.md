@@ -10,7 +10,7 @@ CutNet 会为你选择的应用屏蔽 Wi-Fi 和移动数据，手机上的其他
 
 <a href="https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-zh-CN"><img src="https://img.shields.io/badge/Google_Play-CutNet-000000?style=for-the-badge&logo=googleplay&logoColor=white" alt="在 Google Play 下载" height="40"></a>
 
-[**📲 在 Google Play 下载**](https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-zh-CN) · [网站](https://nourddinak.github.io/CutNet/) · [完整英文版](../../README.md)
+[**📲 在 Google Play 下载**](https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-zh-CN) · [网站](https://cutnet.bridgeapi.top/) · [完整英文版](../../README.md)
 
 <img src="../assets/screens/start.webp" width="140" alt="CutNet"> <img src="../assets/screens/home.webp" width="140" alt="CutNet"> <img src="../assets/screens/online.webp" width="140" alt="CutNet">
 

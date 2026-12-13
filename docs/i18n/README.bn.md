@@ -10,7 +10,7 @@ CutNet আপনার বেছে নেওয়া অ্যাপগুল�
 
 <a href="https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-bn"><img src="https://img.shields.io/badge/Google_Play-CutNet-000000?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play থেকে নিন" height="40"></a>
 
-[**📲 Google Play থেকে নিন**](https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-bn) · [ওয়েবসাইট](https://nourddinak.github.io/CutNet/) · [ইংরেজিতে পূর্ণ সংস্করণ](../../README.md)
+[**📲 Google Play থেকে নিন**](https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-bn) · [ওয়েবসাইট](https://cutnet.bridgeapi.top/) · [ইংরেজিতে পূর্ণ সংস্করণ](../../README.md)
 
 <img src="../assets/screens/start.webp" width="140" alt="CutNet"> <img src="../assets/screens/home.webp" width="140" alt="CutNet"> <img src="../assets/screens/online.webp" width="140" alt="CutNet">
 

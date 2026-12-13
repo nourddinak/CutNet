@@ -10,7 +10,7 @@ O CutNet bloqueia o Wi-Fi e os dados móveis dos apps que você escolher, enquan
 
 <a href="https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-pt-BR"><img src="https://img.shields.io/badge/Google_Play-CutNet-000000?style=for-the-badge&logo=googleplay&logoColor=white" alt="Baixar no Google Play" height="40"></a>
 
-[**📲 Baixar no Google Play**](https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-pt-BR) · [Site](https://nourddinak.github.io/CutNet/) · [Versão completa em inglês](../../README.md)
+[**📲 Baixar no Google Play**](https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-pt-BR) · [Site](https://cutnet.bridgeapi.top/) · [Versão completa em inglês](../../README.md)
 
 <img src="../assets/screens/start.webp" width="140" alt="CutNet"> <img src="../assets/screens/home.webp" width="140" alt="CutNet"> <img src="../assets/screens/online.webp" width="140" alt="CutNet">
 

@@ -10,7 +10,7 @@ CutNet, seçtiğin uygulamaların Wi-Fi ve mobil verisini engeller; telefonunun 
 
 <a href="https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-tr"><img src="https://img.shields.io/badge/Google_Play-CutNet-000000?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play'den indir" height="40"></a>
 
-[**📲 Google Play'den indir**](https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-tr) · [Web sitesi](https://nourddinak.github.io/CutNet/) · [İngilizce tam sürüm](../../README.md)
+[**📲 Google Play'den indir**](https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-tr) · [Web sitesi](https://cutnet.bridgeapi.top/) · [İngilizce tam sürüm](../../README.md)
 
 <img src="../assets/screens/start.webp" width="140" alt="CutNet"> <img src="../assets/screens/home.webp" width="140" alt="CutNet"> <img src="../assets/screens/online.webp" width="140" alt="CutNet">
 

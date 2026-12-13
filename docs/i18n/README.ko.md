@@ -10,7 +10,7 @@ CutNet은 선택한 앱의 Wi-Fi와 모바일 데이터를 차단하고, 나머�
 
 <a href="https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-ko"><img src="https://img.shields.io/badge/Google_Play-CutNet-000000?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play에서 받기" height="40"></a>
 
-[**📲 Google Play에서 받기**](https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-ko) · [웹사이트](https://nourddinak.github.io/CutNet/) · [영어 전체 버전](../../README.md)
+[**📲 Google Play에서 받기**](https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-ko) · [웹사이트](https://cutnet.bridgeapi.top/) · [영어 전체 버전](../../README.md)
 
 <img src="../assets/screens/start.webp" width="140" alt="CutNet"> <img src="../assets/screens/home.webp" width="140" alt="CutNet"> <img src="../assets/screens/online.webp" width="140" alt="CutNet">
 

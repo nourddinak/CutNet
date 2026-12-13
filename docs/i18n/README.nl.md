@@ -10,7 +10,7 @@ CutNet blokkeert wifi en mobiele data voor de apps die je kiest, terwijl de rest
 
 <a href="https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-nl"><img src="https://img.shields.io/badge/Google_Play-CutNet-000000?style=for-the-badge&logo=googleplay&logoColor=white" alt="Downloaden via Google Play" height="40"></a>
 
-[**📲 Downloaden via Google Play**](https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-nl) · [Website](https://nourddinak.github.io/CutNet/) · [Volledige versie in het Engels](../../README.md)
+[**📲 Downloaden via Google Play**](https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme-nl) · [Website](https://cutnet.bridgeapi.top/) · [Volledige versie in het Engels](../../README.md)
 
 <img src="../assets/screens/start.webp" width="140" alt="CutNet"> <img src="../assets/screens/home.webp" width="140" alt="CutNet"> <img src="../assets/screens/online.webp" width="140" alt="CutNet">
 
