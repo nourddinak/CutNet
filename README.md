@@ -10,7 +10,7 @@ CutNet blocks Wi-Fi and mobile data for the apps you pick, while the rest of you
 It works with a local, on-device filter: no servers, no account, nothing leaves your phone.
 
 <a href="https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme"><img src="https://img.shields.io/badge/Google_Play-Get_it_free-000000?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get CutNet on Google Play" height="40"></a>
-<a href="https://nourddinak.github.io/CutNet/"><img src="https://img.shields.io/badge/Website-CutNet-E9B949?style=for-the-badge&logo=googlechrome&logoColor=black" alt="CutNet website" height="40"></a>
+<a href="https://cutnet.bridgeapi.top/"><img src="https://img.shields.io/badge/Website-CutNet-E9B949?style=for-the-badge&logo=googlechrome&logoColor=black" alt="CutNet website" height="40"></a>
 <a href="https://github.com/nourddinak/CutNet/stargazers"><img src="https://img.shields.io/github/stars/nourddinak/CutNet?style=for-the-badge&logo=github&color=141518" alt="GitHub stars" height="40"></a>
 
 ![Android](https://img.shields.io/badge/Android-app-3DDC84?logo=android&logoColor=white)
@@ -25,7 +25,7 @@ It works with a local, on-device filter: no servers, no account, nothing leaves 
 ⭐ **If CutNet helps you, please star this repo. It helps other people find it.**
 
 [**📲 Get it on Google Play**](https://play.google.com/store/apps/details?id=com.cutnet.openapps&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme) &nbsp;·&nbsp;
-[Website](https://nourddinak.github.io/CutNet/) &nbsp;·&nbsp;
+[Website](https://cutnet.bridgeapi.top/) &nbsp;·&nbsp;
 [Features](#-features) &nbsp;·&nbsp;
 [How it works](#%EF%B8%8F-how-it-works) &nbsp;·&nbsp;
 [Privacy](#-privacy) &nbsp;·&nbsp;
@@ -190,7 +190,7 @@ CutNet's website, documentation and translations. The app itself is published on
 
 ## 🌐 Website and llms.txt
 
-- Website: **[nourddinak.github.io/CutNet](https://nourddinak.github.io/CutNet/)**, built from [`docs/`](docs) and deployed to GitHub Pages by [GitHub Actions](.github/workflows/pages.yml) on every push to `main`.
+- Website: **[cutnet.bridgeapi.top](https://cutnet.bridgeapi.top/)**, built from [`docs/`](docs) and deployed to GitHub Pages by [GitHub Actions](.github/workflows/pages.yml) on every push to `main`.
 - [`llms.txt`](llms.txt): a short, plain-text summary of CutNet for AI assistants and search tools.
 
 ## ⭐ Star history
