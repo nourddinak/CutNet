@@ -14,7 +14,7 @@ Key facts:
 - Limitation: Android allows one VPN at a time, so CutNet can't run alongside another VPN app. Some phones' battery savers may stop it unless background running is allowed.
 
 ## Docs
-- [Website](https://nourddinak.github.io/CutNet/): overview, how it works, privacy, FAQ
+- [Website](https://cutnet.bridgeapi.top/): overview, how it works, privacy, FAQ
 - [README](https://github.com/nourddinak/CutNet#readme): features, how it works, permissions, FAQ, 22 languages
 - [Privacy policy](https://nourddinak.github.io/apps-privacy/cutnet.html)
 - [Google Play listing](https://play.google.com/store/apps/details?id=com.cutnet.openapps)

@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://nourddinak.github.io/CutNet/sitemap.xml
+Sitemap: https://cutnet.bridgeapi.top/sitemap.xml
