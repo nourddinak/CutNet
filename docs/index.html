@@ -140,7 +140,7 @@ h2{font-weight:800;font-size:clamp(36px,4.6vw,60px);line-height:1;letter-spacing
 .steps p{margin:0 auto;color:var(--mute);max-width:30ch}
 
 /* screens */
-.screens{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px var(--gut) 24px;margin:48px calc(50% - 50vw) 0;scrollbar-width:thin}
+.screens{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px var(--gut) 24px;margin:48px 0 0;scrollbar-width:thin}
 .screens img{flex:none;width:min(clamp(180px,18vw,240px),calc(62svh * 9 / 16));height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:22px;scroll-snap-align:center;background:#dcdde0}
 .screens::before,.screens::after{content:"";flex:0 0 max(0px,calc((100vw - var(--wrap))/2))}
 
@@ -195,7 +195,7 @@ footer a{text-decoration:none}
 footer a:hover{color:var(--ink);text-decoration:underline}
 
 /* scripts without Latin letters: no tight tracking, more room between lines */
-.nl h1{letter-spacing:0;line-height:1.22}
+.nl h1{letter-spacing:0;line-height:1.22;font-size:clamp(40px,6vw,80px);max-width:18ch}
 .nl h2{letter-spacing:0;line-height:1.3}
 .nl .steps li::before,.nl .count b{letter-spacing:0}
 
